@@ -1,0 +1,184 @@
+{
+  "laptops": [
+    {
+      "id": 1,
+      "name": "Mac book",
+      "brand": "Apple",
+      "processor": "Intel Core i5",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "price": 55000
+    },
+    {
+      "id": 2,
+      "name": "Dell XPS 13",
+      "brand": "Dell",
+      "processor": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "price": 125000
+    },
+    {
+      "id": 3,
+      "name": "Microsoft Laptop 5",
+      "brand": "Microsoft",
+      "processor": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 115000
+    },
+    {
+      "id": 4,
+      "name": "HP Victus 15",
+      "brand": "HP",
+      "processor": "AMD Ryzen 5",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 72000
+    },
+    {
+      "id": 5,
+      "name": "HP Spectre x360",
+      "brand": "HP",
+      "processor": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "price": 145000
+    },
+    {
+      "id": 6,
+      "name": "Lenovo IdeaPad Slim 3",
+      "brand": "Lenovo",
+      "processor": "Intel Core i5",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "price": 48000
+    },
+    {
+      "id": 7,
+      "name": "Lenovo ThinkPad E14",
+      "brand": "Lenovo",
+      "processor": "AMD Ryzen 5",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 68000
+    },
+    {
+      "id": 8,
+      "name": "Lenovo Legion 5",
+      "brand": "Lenovo",
+      "processor": "AMD Ryzen 7",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "price": 115000
+    },
+    {
+      "id": 9,
+      "name": "Asus VivoBook 15",
+      "brand": "Asus",
+      "processor": "Intel Core i5",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "price": 52000
+    },
+    {
+      "id": 10,
+      "name": "Asus ZenBook 14",
+      "brand": "Asus",
+      "processor": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 95000
+    },
+    {
+      "id": 11,
+      "name": "Asus TUF Gaming F15",
+      "brand": "Asus",
+      "processor": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "price": 105000
+    },
+    {
+      "id": 12,
+      "name": "Acer Aspire 5",
+      "brand": "Acer",
+      "processor": "Intel Core i5",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "price": 49000
+    },
+    {
+      "id": 13,
+      "name": "Acer Nitro V",
+      "brand": "Acer",
+      "processor": "Intel Core i5",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 75000
+    },
+    {
+      "id": 14,
+      "name": "Acer Swift Go 14",
+      "brand": "Acer",
+      "processor": "Intel Core Ultra 5",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 78000
+    },
+    {
+      "id": 15,
+      "name": "Apple MacBook Air M2",
+      "brand": "Apple",
+      "processor": "Apple M2",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "price": 85000
+    },
+    {
+      "id": 16,
+      "name": "Apple MacBook Air M3",
+      "brand": "Apple",
+      "processor": "Apple M3",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 125000
+    },
+    {
+      "id": 17,
+      "name": "Apple MacBook Pro M3",
+      "brand": "Apple",
+      "processor": "Apple M3",
+      "ram": "18GB",
+      "storage": "512GB SSD",
+      "price": 180000
+    },
+    {
+      "id": 18,
+      "name": "MSI Thin 15",
+      "brand": "MSI",
+      "processor": "Intel Core i5",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 65000
+    },
+    {
+      "id": 19,
+      "name": "Samsung Galaxy Book4",
+      "brand": "Samsung",
+      "processor": "Intel Core i5",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 70000
+    },
+    {
+      "id": 20,
+      "name": "Microsoft Surface Laptop 5",
+      "brand": "Microsoft",
+      "processor": "Intel Core i7",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 115000
+    }
+  ]
+}
