@@ -1,4 +1,8 @@
 # Laptop Management System Using JSON Server
+## **🌐 Live Project**
+
+- **Frontend (Netlify):** [Laptop Management Website](https://deft-kashata-f9ddd2.netlify.app)
+- **Backend (Render):** [Laptop Management API](https://laptop-management-using-json-server-4.onrender.com)
 
 ## Project Overview
 
