@@ -1,5 +1,5 @@
 
-const API = "http://localhost:3000/laptops";
+const API = "https://laptop-management-using-json-server-4.onrender.com/laptops";
 
 const fields = ["name", "brand", "processor", "ram", "storage", "price"];
 
